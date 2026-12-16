@@ -1,7 +1,7 @@
 # remote-cli-runner
 
-[!IMPORTANT]
-**Development takes place on Forgejo. GitHub is a read-only mirror.**
+> [!IMPORTANT]
+> **Development takes place on Forgejo. GitHub is a read-only mirror.**
 
 **remote-cli-runner (rcr)** is a lightweight, cross-platform SSH-based tool that lets you run common network and diagnostic commands (e.g., `ping`, `nslookup`, or arbitrary shell commands) **on a remote host**, while using a simple local CLI.
 
