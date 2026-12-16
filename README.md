@@ -2,6 +2,13 @@
 
 > [!IMPORTANT]
 > **Development takes place on Forgejo. GitHub is a read-only mirror.**
+>
+> The primary repository is hosted on [Forgejo](https://git.route4all.com/michaelklose/remote-cli-runner).
+>
+> All development, issues, and pull requests are managed on Forgejo.
+> Please submit contributions and bug reports there.
+>
+> GitHub is automatically synchronized from Forgejo and serves as an external disaster recovery mirror.
 
 **remote-cli-runner (rcr)** is a lightweight, cross-platform SSH-based tool that lets you run common network and diagnostic commands (e.g., `ping`, `nslookup`, or arbitrary shell commands) **on a remote host**, while using a simple local CLI.
 
